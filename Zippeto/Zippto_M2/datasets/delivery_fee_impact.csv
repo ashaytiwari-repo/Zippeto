@@ -1,0 +1,5 @@
+segment,orders,avg_fee,fee_share_of_net_revenue_pct,fee_covers_rider_cost_pct,margin_revenue_per_order,rider_cost_per_order
+Night,29343,11.577719,10.181828,19.961584,102.131908,58.000000
+Day,144383,15.000000,10.792427,43.088513,123.986340,34.812062
+Night / control,13589,25.000000,19.687321,43.103448,101.985281,58.000000
+Night / free_delivery,15754,0.000000,0.000000,0.000000,102.258384,58.000000

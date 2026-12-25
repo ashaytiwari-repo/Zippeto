@@ -1,0 +1,9 @@
+issue_id,issue,raw_rows_checked,rows_affected,rows_changed,rows_removed_or_isolated,rows_remaining,treatment,severity
+DQ-01,Duplicate order records,340249,7404,0,3702,336547,"Deterministic deduplication (app > legacy_pos, then earliest row)",High
+DQ-02,Non-canonical city labels,340249,102359,102359,0,340249,Strip/lowercase explicit map to 4 canonical cities; retain city_raw,Medium
+DQ-03,Mixed UTC/IST timestamps,340249,102224,102224,0,340249,Convert legacy_pos (trailing Z) from UTC to IST (+05:30); retain created_at_raw,Critical
+DQ-04,Refund rows mixed with orders,335647,10005,0,10005,325642,Separate into fact_refunds.csv linked via original_order_id,High
+DQ-05,Cancelled orders mixed with delivered,335647,8661,0,8661,316981,Separate into cancelled_orders.csv,Medium
+DQ-06,Test/QA traffic (is_test=True),336547,900,0,900,335647,Exclude from analytical facts; preserve in excluded_test_orders.csv,Medium
+DQ-07,Conditional NULL delivered_minutes,340249,18921,0,0,340249,Retain NULL for CANCELLED/REFUNDED; never impute 0,Low
+DQ-08,Optional NULL promo_code,340249,280899,0,0,340249,Retain NULL; interpret as no promotion (100% discount=0 cross-check),Low

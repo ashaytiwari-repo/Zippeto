@@ -1,0 +1,62 @@
+{
+  "total_raw_rows": 340249,
+  "distinct_order_ids": 336547,
+  "repeated_order_ids": 3702,
+  "rows_in_repeated_groups": 7404,
+  "total_excess_rows": 3702,
+  "group_size_distribution": {
+    "2": 3702
+  },
+  "exact_duplicate_excess_rows_raw": 1133,
+  "by_type_and_status": {
+    "CANCELLED": {
+      "cross_system_app_legacy": 38,
+      "exact_duplicate": 38,
+      "same_system_city_variant": 26,
+      "All": 102
+    },
+    "DELIVERED": {
+      "cross_system_app_legacy": 1459,
+      "exact_duplicate": 1053,
+      "same_system_city_variant": 965,
+      "All": 3477
+    },
+    "REFUNDED": {
+      "cross_system_app_legacy": 50,
+      "exact_duplicate": 42,
+      "same_system_city_variant": 31,
+      "All": 123
+    },
+    "All": {
+      "cross_system_app_legacy": 1547,
+      "exact_duplicate": 1133,
+      "same_system_city_variant": 1022,
+      "All": 3702
+    }
+  },
+  "by_type_totals": {
+    "cross_system_app_legacy": 1547,
+    "exact_duplicate": 1133,
+    "same_system_city_variant": 1022
+  },
+  "by_status_totals": {
+    "CANCELLED": 102,
+    "DELIVERED": 3477,
+    "REFUNDED": 123
+  },
+  "conflicting_groups_count": 0,
+  "cross_system_count": 1547,
+  "cross_system_also_city_diff": 772,
+  "cross_system_raw_diff_min_unique": [
+    330.0
+  ],
+  "test_dup_excess_total": 17,
+  "test_dup_by_status": {
+    "CANCELLED": 1,
+    "DELIVERED": 16
+  },
+  "non_test_delivered_dup_excess": 3461,
+  "non_test_delivered_dup_gmv": 1967844.26,
+  "non_test_refund_dup_excess": 123,
+  "non_test_refund_dup_gmv_abs": 40235.69
+}

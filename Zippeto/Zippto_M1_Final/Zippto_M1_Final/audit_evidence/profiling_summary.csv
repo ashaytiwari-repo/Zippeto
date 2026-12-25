@@ -1,0 +1,27 @@
+dataset,column,dtype,row_count,null_count,null_pct,non_null_count,fill_pct,distinct_non_null,min_value,p25_value,median_value,mean_value,p75_value,p95_value,p99_value,max_value,sample_values
+orders,order_id,object,340249,0,0.0,340249,100.0,336547,,,,,,,,,'O0320945' (2) | 'O0021216' (2) | 'O0154845' (2) | 'O0210383' (2) | 'O0244321' (2)
+orders,customer_id,object,340249,0,0.0,340249,100.0,40403,,,,,,,,,'C_TEST_QA' (917) | 'C016475' (56) | 'C004621' (52) | 'C016391' (51) | 'C026655' (49)
+orders,store_id,object,340249,0,0.0,340249,100.0,28,,,,,,,,,'SBEN01' (17733) | 'SBEN03' (17615) | 'SBEN00' (17615) | 'SBEN02' (17577) | 'SMUM01' (16149)
+orders,rider_id,object,340249,0,0.0,340249,100.0,240,,,,,,,,,'RBEN028' (2024) | 'RBEN026' (1987) | 'RBEN008' (1985) | 'RBEN039' (1978) | 'RBEN043' (1973)
+orders,city,object,340249,0,0.0,340249,100.0,13,,,,,,,,,'Bengaluru' (80300) | 'Mumbai' (72839) | 'Gurugram' (42640) | 'Hyderabad' (42111) | 'Bombay' (15687)
+orders,created_at,object,340249,0,0.0,340249,100.0,333070,,,,,,,,,'2026-10-13 00:50:14' (4) | '2026-08-23 21:23:35' (4) | '2026-09-29 19:05:04' (3) | '2026-11-02 18:17:34' (3) | '2026-11-10 20:57:15' (3)
+orders,source_system,object,340249,0,0.0,340249,100.0,2,,,,,,,,,'app' (238025) | 'legacy_pos' (102224)
+orders,status,object,340249,0,0.0,340249,100.0,3,,,,,,,,,'DELIVERED' (321328) | 'REFUNDED' (10128) | 'CANCELLED' (8793)
+orders,gmv,float64,340249,0,0.0,340249,100.0,105242,-3166.67,362.63,501.25,538.1031,685.78,1070.112,1464.2616,4088.4,
+orders,discount,float64,340249,0,0.0,340249,100.0,5120,0.0,0.0,0.0,11.3471,0.0,75.0,75.0,75.0,
+orders,delivery_fee,float64,340249,0,0.0,340249,100.0,3,0.0,15.0,15.0,14.2397,15.0,15.0,25.0,25.0,
+orders,promo_code,object,340249,280899,82.5569,59350,17.4431,2,,,,,,,,,'SAVE15' (53726) | 'NIGHT15' (5624)
+orders,promised_minutes,int64,340249,0,0.0,340249,100.0,2,10.0,10.0,10.0,10.476,10.0,15.0,15.0,15.0,
+orders,delivered_minutes,float64,340249,18921,5.5609,321328,94.4391,24,4.0,7.0,9.0,9.436,12.0,15.0,18.0,27.0,
+orders,is_test,bool,340249,0,0.0,340249,100.0,2,,,,,,,,,'False' (339332) | 'True' (917)
+customers,customer_id,object,42000,0,0.0,42000,100.0,42000,,,,,,,,,'C041983' (1) | 'C041982' (1) | 'C041981' (1) | 'C041980' (1) | 'C041979' (1)
+customers,city,object,42000,0,0.0,42000,100.0,4,,,,,,,,,'Bengaluru' (14374) | 'Mumbai' (12641) | 'Gurugram' (7527) | 'Hyderabad' (7458)
+customers,signup_date,object,42000,0,0.0,42000,100.0,400,,,,,,,,,'2026-07-28' (132) | '2025-11-11' (132) | '2025-10-26' (131) | '2026-07-03' (129) | '2026-07-25' (129)
+stores,store_id,object,28,0,0.0,28,100.0,28,,,,,,,,,'SBEN00' (1) | 'SBEN01' (1) | 'SBEN02' (1) | 'SBEN03' (1) | 'SBEN04' (1)
+stores,city,object,28,0,0.0,28,100.0,4,,,,,,,,,'Bengaluru' (7) | 'Mumbai' (7) | 'Gurugram' (7) | 'Hyderabad' (7)
+stores,night_enabled,bool,28,0,0.0,28,100.0,2,,,,,,,,,'True' (16) | 'False' (12)
+riders,rider_id,object,240,0,0.0,240,100.0,240,,,,,,,,,'RBEN000' (1) | 'RBEN001' (1) | 'RBEN002' (1) | 'RBEN003' (1) | 'RBEN004' (1)
+riders,city,object,240,0,0.0,240,100.0,4,,,,,,,,,'Bengaluru' (60) | 'Mumbai' (60) | 'Gurugram' (60) | 'Hyderabad' (60)
+experiment_assignment,customer_id,object,42000,0,0.0,42000,100.0,42000,,,,,,,,,'C041983' (1) | 'C041982' (1) | 'C041981' (1) | 'C041980' (1) | 'C041979' (1)
+experiment_assignment,experiment_group,object,42000,0,0.0,42000,100.0,2,,,,,,,,,'free_delivery' (21098) | 'control' (20902)
+experiment_assignment,assigned_at,object,42000,0,0.0,42000,100.0,1,,,,,,,,,'2026-09-28' (42000)

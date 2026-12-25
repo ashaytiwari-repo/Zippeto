@@ -1,0 +1,71 @@
+{
+  "total_assignments": 42000,
+  "duplicate_customer_assignments": 0,
+  "inconsistent_customer_assignments": 0,
+  "invalid_experiment_groups": 0,
+  "null_cells": 0,
+  "customers_missing_assignment": 0,
+  "assignments_missing_customer": 0,
+  "orders_missing_assignment_non_test": 0,
+  "inconsistent_assignment_across_orders": 0,
+  "group_counts": {
+    "free_delivery": 21098,
+    "control": 20902
+  },
+  "srm_test": {
+    "expected_per_group": 21000.0,
+    "chi2_stat": 0.914667,
+    "p_value": 0.338879,
+    "srm_detected_p_lt_0_01": false
+  },
+  "city_balance": {
+    "control": {
+      "Bengaluru": 7119,
+      "Gurugram": 3798,
+      "Hyderabad": 3731,
+      "Mumbai": 6254
+    },
+    "free_delivery": {
+      "Bengaluru": 7255,
+      "Gurugram": 3729,
+      "Hyderabad": 3727,
+      "Mumbai": 6387
+    }
+  },
+  "assigned_at_distribution": {
+    "2026-09-28": 42000
+  },
+  "signup_after_assigned_at": 0,
+  "timing_vs_orders": {
+    "delivered_orders_before_assigned_at_all": 143255,
+    "delivered_orders_before_assigned_at_post_launch": 0,
+    "night_delivered_orders_before_assigned_at": 0
+  },
+  "post_launch_night_outcome_sanity": {
+    "night_orders_by_group": {
+      "control": 13589,
+      "free_delivery": 15754
+    },
+    "night_orders_per_assigned_user": {
+      "control": 0.650129,
+      "free_delivery": 0.746706
+    },
+    "pct_lift_free_delivery_vs_control": 14.8551
+  },
+  "delivery_fee_by_group_post_launch_night": {
+    "control": {
+      "25.0": 13589
+    },
+    "free_delivery": {
+      "0.0": 15754
+    }
+  },
+  "delivery_fee_by_group_post_launch_day": {
+    "control": {
+      "15.0": 71512
+    },
+    "free_delivery": {
+      "15.0": 72871
+    }
+  }
+}

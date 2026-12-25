@@ -1,0 +1,8 @@
+dimension,definition,raw_score,clean_score
+Required-field completeness,Required fields non-null; delivered_minutes non-null on delivered rows,100.00%,100.00%
+Uniqueness,Distinct order_id / raw rows (raw); unique PK in fact_orders (clean),98.91%,100.00%
+Field-level validity (stated rules),Rows passing status/GMV sign/non-negative fee & discount/duration rules,100.00%,100.00%
+Commercial discount rule (discount <= GMV),Delivered/cancelled rows where discount <= GMV (new Phase 6 check),99.95%,100.00% (non-test)
+City consistency,Rows using one of 4 canonical city names / total rows,69.92%,100.00%
+Time consistency (IST),Rows natively expressed as IST (app naive rows) / total rows,69.96%,100.00% (normalized)
+Referential integrity,Non-test deduplicated rows resolving all 4 FKs + refund->original FK,99.73% (incl. 900 test)*,100.00% (0 orphans)

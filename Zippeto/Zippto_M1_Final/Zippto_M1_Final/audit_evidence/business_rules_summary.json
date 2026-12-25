@@ -1,0 +1,285 @@
+{
+  "raw_validity_failures": {
+    "status_invalid": 0,
+    "source_invalid": 0,
+    "city_unmapped": 0,
+    "gmv_sign_fail_delivered_cancelled": 0,
+    "gmv_sign_fail_refund": 0,
+    "discount_negative": 0,
+    "discount_gt_gmv_deliv_canc": 171,
+    "delivery_fee_negative": 0,
+    "promised_minutes_nonpositive": 0,
+    "delivered_minutes_negative": 0,
+    "delivered_minutes_zero": 0,
+    "delivered_null_delivered_minutes": 0,
+    "cancelled_nonnull_delivered_minutes": 0,
+    "refund_nonnull_delivered_minutes": 0,
+    "total_failures": 0
+  },
+  "promo_code_validation": {
+    "null_promo_nonzero_discount": 0,
+    "nonnull_promo_zero_discount": 0,
+    "breakdown": {
+      "<NULL>": {
+        "raw_rows": 280899,
+        "discount_min": 0.0,
+        "discount_max": 0.0,
+        "discount_mean": 0.0,
+        "discount_pct_min": 0.0,
+        "discount_pct_max": 0.0,
+        "discount_pct_median": 0.0,
+        "statuses": {
+          "DELIVERED": 263588,
+          "REFUNDED": 10128,
+          "CANCELLED": 7183
+        },
+        "is_test_true": 746
+      },
+      "NIGHT15": {
+        "raw_rows": 5624,
+        "discount_min": 10.95,
+        "discount_max": 75.0,
+        "discount_mean": 59.85,
+        "discount_pct_min": 3.9,
+        "discount_pct_max": 7500.0,
+        "discount_pct_median": 15.0,
+        "statuses": {
+          "DELIVERED": 5370,
+          "CANCELLED": 254
+        },
+        "is_test_true": 10
+      },
+      "SAVE15": {
+        "raw_rows": 53726,
+        "discount_min": 13.94,
+        "discount_max": 75.0,
+        "discount_mean": 65.6,
+        "discount_pct_min": 2.48,
+        "discount_pct_max": 7500.0,
+        "discount_pct_median": 14.46,
+        "statuses": {
+          "DELIVERED": 52370,
+          "CANCELLED": 1356
+        },
+        "is_test_true": 161
+      }
+    },
+    "night15_in_night_hours_pct": 100.0,
+    "night15_post_launch_pct": 100.0,
+    "discount_at_75_cap_count": 29513
+  },
+  "test_order_validation": {
+    "raw_test_rows": 917,
+    "raw_test_by_status": {
+      "DELIVERED": 886,
+      "CANCELLED": 31
+    },
+    "dedup_test_rows": 900,
+    "dedup_test_by_status": {
+      "DELIVERED": 870,
+      "CANCELLED": 30
+    },
+    "test_customer_ids": {
+      "C_TEST_QA": 900
+    },
+    "all_test_ids_start_with_T": true,
+    "non_test_ids_starting_with_T": 0,
+    "test_gmv_unique": [
+      1.0
+    ],
+    "test_delivered_gmv": 870.0,
+    "test_cancelled_gmv": 30.0
+  },
+  "refund_validation": {
+    "clean_refund_rows": 10005,
+    "total_refunded_gmv_abs": 3374553.45,
+    "refunds_without_delivered_original": 0,
+    "duplicate_original_ids": 0,
+    "refund_gt_original_gmv": 0,
+    "full_refunds_100pct": 66,
+    "refund_customer_mismatch": 0,
+    "refund_store_mismatch": 0,
+    "refund_rider_mismatch": 0,
+    "refund_city_mismatch": 0,
+    "refund_ratio_min": 0.199978,
+    "refund_ratio_median": 0.6,
+    "refund_ratio_mean": 0.600069,
+    "refund_ratio_max": 1.0,
+    "refund_ratio_distribution": {
+      "<=20%": 40,
+      "20% to 40%": 2463,
+      "40% to 60%": 2510,
+      "60% to 80%": 2504,
+      "80% to <100%": 2422,
+      "100% (Full)": 66
+    },
+    "pre_launch_refunds_landing_post_launch": 33,
+    "post_launch_refund_gmv_rates": {
+      "orig_night_gmv": 13940154.26,
+      "orig_day_gmv": 83063651.18,
+      "ref_orig_night_abs": 378998.28,
+      "ref_orig_day_abs": 1503782.75,
+      "ref_evt_night_abs": 506574.26,
+      "ref_evt_day_abs": 1376206.77,
+      "night_rate_orig_time_pct": 2.7188,
+      "day_rate_orig_time_pct": 1.8104,
+      "night_rate_evt_time_pct": 3.6339,
+      "day_rate_evt_time_pct": 1.6568
+    }
+  },
+  "store_night_enabled_checks": {
+    "night_orders_non_night_store_delivered": 0,
+    "night_orders_non_night_store_cancelled": 0
+  },
+  "gmv_summary": {
+    "delivered_gmv_all_periods": 179631206.2,
+    "refunded_gmv_all_periods_abs": 3374553.45,
+    "net_gmv_all_periods": 176256652.75,
+    "post_launch_delivered_gmv": 97003805.44,
+    "post_launch_net_gmv_by_city": {
+      "Bengaluru": 32123771.74,
+      "Gurugram": 17017372.66,
+      "Hyderabad": 16815852.52,
+      "Mumbai": 29164027.49
+    }
+  },
+  "delivery_fee_distribution": {
+    "0.0": 15754,
+    "15.0": 287638,
+    "25.0": 13589
+  },
+  "delivered_minutes_by_promised": {
+    "10": {
+      "min": 4,
+      "median": 9.0,
+      "p95": 15.0,
+      "max": 25,
+      "count": 287638,
+      "on_time_pct": 66.55
+    },
+    "15": {
+      "min": 4,
+      "median": 13.0,
+      "p95": 18.0,
+      "max": 27,
+      "count": 29343,
+      "on_time_pct": 80.31
+    }
+  },
+  "outlier_summary": [
+    {
+      "field": "fact_orders.gmv",
+      "count": 316981,
+      "min": 53.51,
+      "p01": 177.44,
+      "p05": 242.38,
+      "p25": 376.34,
+      "median": 511.17,
+      "mean": 566.69,
+      "p75": 694.1,
+      "p95": 1078.96,
+      "p99": 1472.09,
+      "max": 4088.4,
+      "iqr_lower": -100.3,
+      "iqr_upper": 1170.74,
+      "count_below_iqr": 0,
+      "count_above_iqr": 10777,
+      "pct_outside_iqr": 3.3999
+    },
+    {
+      "field": "fact_orders.discount",
+      "count": 316981,
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 11.7,
+      "p75": 0.0,
+      "p95": 75.0,
+      "p99": 75.0,
+      "max": 75.0,
+      "iqr_lower": 0.0,
+      "iqr_upper": 0.0,
+      "count_below_iqr": 0,
+      "count_above_iqr": 56990,
+      "pct_outside_iqr": 17.979
+    },
+    {
+      "field": "fact_orders.delivery_fee",
+      "count": 316981,
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 15.0,
+      "p25": 15.0,
+      "median": 15.0,
+      "mean": 14.68,
+      "p75": 15.0,
+      "p95": 15.0,
+      "p99": 25.0,
+      "max": 25.0,
+      "iqr_lower": 15.0,
+      "iqr_upper": 15.0,
+      "count_below_iqr": 15754,
+      "count_above_iqr": 13589,
+      "pct_outside_iqr": 9.257
+    },
+    {
+      "field": "fact_orders.delivered_minutes",
+      "count": 316981,
+      "min": 4.0,
+      "p01": 4.0,
+      "p05": 4.0,
+      "p25": 7.0,
+      "median": 9.0,
+      "mean": 9.44,
+      "p75": 12.0,
+      "p95": 15.0,
+      "p99": 18.0,
+      "max": 27.0,
+      "iqr_lower": -0.5,
+      "iqr_upper": 19.5,
+      "count_below_iqr": 0,
+      "count_above_iqr": 1053,
+      "pct_outside_iqr": 0.3322
+    },
+    {
+      "field": "fact_refunds.abs_gmv",
+      "count": 10005,
+      "min": 24.55,
+      "p01": 61.04,
+      "p05": 92.35,
+      "p25": 180.45,
+      "median": 286.62,
+      "mean": 337.29,
+      "p75": 432.38,
+      "p95": 750.17,
+      "p99": 1094.25,
+      "max": 3166.67,
+      "iqr_lower": -197.44,
+      "iqr_upper": 810.27,
+      "count_below_iqr": 0,
+      "count_above_iqr": 384,
+      "pct_outside_iqr": 3.8381
+    },
+    {
+      "field": "fact_refunds.refund_pct_of_orig_gmv",
+      "count": 10005,
+      "min": 20.0,
+      "p01": 21.0,
+      "p05": 24.0,
+      "p25": 40.0,
+      "median": 60.0,
+      "mean": 60.01,
+      "p75": 80.0,
+      "p95": 96.0,
+      "p99": 99.0,
+      "max": 100.0,
+      "iqr_lower": -20.0,
+      "iqr_upper": 140.0,
+      "count_below_iqr": 0,
+      "count_above_iqr": 0,
+      "pct_outside_iqr": 0.0
+    }
+  ]
+}

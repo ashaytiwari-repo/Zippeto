@@ -1,0 +1,57 @@
+{
+  "run_started_utc": "2026-12-25T04:51:59.854762+00:00",
+  "run_completed_utc": "2026-12-25T04:52:12.994809+00:00",
+  "status": "SUCCESS",
+  "inputs": {
+    "orders": {
+      "filename": "orders.csv",
+      "bytes": 36922116,
+      "sha256": "edc4f4fe34450a0651fdc2e34a60a2aca5d440c7de36e5461391f58b191b643a"
+    },
+    "customers": {
+      "filename": "customers.csv",
+      "bytes": 1172579,
+      "sha256": "27f8a912c85715843d158ba13d9fd1bff4f69c5de262e88b216a5da3da02323a"
+    },
+    "stores": {
+      "filename": "stores.csv",
+      "bytes": 628,
+      "sha256": "1cb786716e2d85a68eefa7f1b2af90df827f821b33f6dbe6423703759534adfc"
+    },
+    "riders": {
+      "filename": "riders.csv",
+      "bytes": 4094,
+      "sha256": "08f1467ad0ae74ebe0b993a83b5646badde1343a4dbf73bbf1af531f36f2bfa9"
+    },
+    "experiment_assignment": {
+      "filename": "experiment_assignment.csv",
+      "bytes": 1260629,
+      "sha256": "93f293de82d980d78f0d2a9793a25604db3c3939819ba5575467c3433e50a721"
+    }
+  },
+  "counts": {
+    "raw_orders": 340249,
+    "city_rows_standardized": 102359,
+    "utc_timestamps_converted": 102224,
+    "duplicate_order_ids": 3702,
+    "duplicate_excess_rows_removed": 3702,
+    "after_deduplication": 336547,
+    "unique_test_orders_excluded": 900,
+    "non_test_deduplicated": 335647,
+    "fact_orders_delivered": 316981,
+    "fact_refunds": 10005,
+    "cancelled_orders": 8661,
+    "reconciliation_difference": 0,
+    "dimensions": {
+      "dim_customers.csv": 42000,
+      "dim_stores.csv": 28,
+      "dim_riders.csv": 240,
+      "dim_experiment_assignment.csv": 42000
+    }
+  },
+  "timestamp_range_ist": {
+    "min": "2026-08-03 06:00:31",
+    "max": "2026-11-23 05:03:47"
+  },
+  "conflicting_duplicate_columns": []
+}

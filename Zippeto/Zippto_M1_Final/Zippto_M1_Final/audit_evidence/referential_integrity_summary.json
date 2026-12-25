@@ -1,0 +1,52 @@
+{
+  "non_test_rows_checked": 335647,
+  "checks": [
+    {
+      "relationship": "non_test.customer_id -> dim_customers.customer_id",
+      "rows_checked": 335647,
+      "orphans": 0,
+      "city_mismatches": 0
+    },
+    {
+      "relationship": "non_test.store_id -> dim_stores.store_id",
+      "rows_checked": 335647,
+      "orphans": 0,
+      "city_mismatches": 0
+    },
+    {
+      "relationship": "non_test.rider_id -> dim_riders.rider_id",
+      "rows_checked": 335647,
+      "orphans": 0,
+      "city_mismatches": 0
+    },
+    {
+      "relationship": "non_test.customer_id -> dim_experiment_assignment.customer_id",
+      "rows_checked": 335647,
+      "orphans": 0,
+      "city_mismatches": null
+    },
+    {
+      "relationship": "fact_refunds.original_order_id -> fact_orders.order_id",
+      "rows_checked": 10005,
+      "orphans": 0,
+      "city_mismatches": null
+    }
+  ],
+  "total_non_test_orphans": 0,
+  "total_non_test_city_mismatches": 0,
+  "test_rows_orphans_informational": {
+    "rows": 900,
+    "customer_orphans": 900,
+    "store_orphans": 0,
+    "rider_orphans": 0,
+    "experiment_orphans": 900
+  },
+  "dimension_coverage_delivered": {
+    "customers_total": 42000,
+    "customers_with_delivered_orders": 40334,
+    "customers_with_zero_delivered_orders": 1666,
+    "stores_with_zero_delivered_orders": 0,
+    "riders_with_zero_delivered_orders": 0
+  },
+  "raw_city_mismatches_before_standardization_delivered": 95205
+}

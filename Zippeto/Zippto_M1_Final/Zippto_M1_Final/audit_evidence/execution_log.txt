@@ -1,0 +1,40 @@
+[2026-12-22 16:46:07 UTC] === Zippto Night Owl M1 Independent Audit Pipeline START ===
+[2026-12-22 16:46:07 UTC] Python: 3.12.16 | Platform: Linux-6.18.65-x86_64-with-glibc2.39
+[2026-12-22 16:46:07 UTC] Working dir: /home/antigravity/Zippto_M1_Final/python
+[2026-12-22 16:46:07 UTC] Running 01_data_profiling.py ...
+[2026-12-22 16:46:12 UTC]   OUT: [01_data_profiling] Saved profiling_summary.csv (26 column profiles) and profiling_details.json
+[2026-12-22 16:46:12 UTC]   OUT:   - orders: 340,249 rows, 15 cols, 336,547 distinct order_id, 3,702 dup excess, 299,820 nulls
+[2026-12-22 16:46:12 UTC]   OUT:   - customers: 42,000 rows, 3 cols, 42,000 distinct customer_id, 0 dup excess, 0 nulls
+[2026-12-22 16:46:12 UTC]   OUT:   - stores: 28 rows, 3 cols, 28 distinct store_id, 0 dup excess, 0 nulls
+[2026-12-22 16:46:12 UTC]   OUT:   - riders: 240 rows, 2 cols, 240 distinct rider_id, 0 dup excess, 0 nulls
+[2026-12-22 16:46:12 UTC]   OUT:   - experiment_assignment: 42,000 rows, 3 cols, 42,000 distinct customer_id, 0 dup excess, 0 nulls
+[2026-12-22 16:46:12 UTC] OK: 01_data_profiling.py (5.21s)
+[2026-12-22 16:46:12 UTC] Running 02_data_cleaning.py ...
+[2026-12-22 16:46:22 UTC]   OUT: [02_data_cleaning] SUCCESS | raw=340,249 -> dedup=336,547 -> non_test=335,647 -> delivered=316,981, refunds=10,005, cancelled=8,661, test=900, dup_removed=3,702
+[2026-12-22 16:46:22 UTC] OK: 02_data_cleaning.py (10.15s)
+[2026-12-22 16:46:22 UTC] Running 03_duplicate_validation.py ...
+[2026-12-22 16:46:37 UTC]   OUT: [03_duplicate_validation] repeated_ids=3,702, exact_excess=1,133, conflicts=0, non_test_deliv_gmv_inflation=₹1,967,844.26, cross_sys_also_city_diff=772
+[2026-12-22 16:46:37 UTC] OK: 03_duplicate_validation.py (14.52s)
+[2026-12-22 16:46:37 UTC] Running 04_timestamp_validation.py ...
+[2026-12-22 16:46:41 UTC]   OUT: [04_timestamp_validation] IST range: 2026-08-03 06:00:31 to 2026-11-23 05:03:47 | corr(app,leg_utc)=-0.0423 vs corr(app,leg_ist)=0.9995 | PL night=29,343 (16.89%) vs wrong=23,876 (13.74%)
+[2026-12-22 16:46:41 UTC] OK: 04_timestamp_validation.py (4.05s)
+[2026-12-22 16:46:41 UTC] Running 05_business_rule_validation.py ...
+[2026-12-22 16:46:45 UTC]   OUT: [05_business_rule_validation] raw_failures=0, discount>gmv=171, refund>orig=0, deliv_gmv=₹179,631,206.20, ref_abs=₹3,374,553.45, net_gmv=₹176,256,652.75, NIGHT15_in_night=100.0%
+[2026-12-22 16:46:45 UTC] OK: 05_business_rule_validation.py (4.22s)
+[2026-12-22 16:46:45 UTC] Running 06_referential_integrity.py ...
+[2026-12-22 16:46:48 UTC]   OUT: [06_referential_integrity] non_test=335,647, total_orphans=0, city_mismatches=0, inactive_customers=1,666, test_cust_orphans=900
+[2026-12-22 16:46:48 UTC] OK: 06_referential_integrity.py (2.98s)
+[2026-12-22 16:46:48 UTC] Running 07_experiment_validation.py ...
+[2026-12-22 16:46:51 UTC]   OUT: [07_experiment_validation] n=42,000 (fd=21,098, ctrl=20,902), SRM p=0.3389, pre_assign_pl=0, pre_assign_all=143,255, night_per_user_lift=14.86%
+[2026-12-22 16:46:51 UTC] OK: 07_experiment_validation.py (2.66s)
+[2026-12-22 16:46:51 UTC] Running execute_sql_duckdb.py ...
+[2026-12-22 16:47:12 UTC]   OUT: [execute_sql_duckdb] Executed 32 SQL queries across 10 suites in DuckDB v2.0.1
+[2026-12-22 16:47:12 UTC] OK: execute_sql_duckdb.py (21.02s)
+[2026-12-22 16:47:12 UTC] Running 08_final_validation.py ...
+[2026-12-22 16:47:14 UTC]   OUT: [08_final_validation] Metric Register: 103/103 VERIFIED, 0 MISMATCH
+[2026-12-22 16:47:14 UTC]   OUT: [08_final_validation] Validation Suite: 30 PASS, 0 FAIL, 2 INFO/INFO_ISOLATED
+[2026-12-22 16:47:14 UTC] OK: 08_final_validation.py (2.11s)
+[2026-12-22 16:47:14 UTC] Running 09_generate_charts.py ...
+[2026-12-22 16:47:23 UTC]   OUT: [09_generate_charts] Generated 8 charts in /home/antigravity/Zippto_M1_Final/report/charts
+[2026-12-22 16:47:23 UTC] OK: 09_generate_charts.py (8.73s)
+[2026-12-22 16:47:23 UTC] === Pipeline COMPLETED SUCCESSFULLY in 75.64s ===

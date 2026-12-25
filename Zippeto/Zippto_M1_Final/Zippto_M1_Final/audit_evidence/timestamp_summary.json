@@ -1,0 +1,203 @@
+{
+  "source_vs_z_crosstab": {
+    "False": {
+      "app": 238025,
+      "legacy_pos": 0
+    },
+    "True": {
+      "app": 0,
+      "legacy_pos": 102224
+    }
+  },
+  "legacy_pos_all_have_z": true,
+  "legacy_pos_all_have_T": true,
+  "app_any_have_z": false,
+  "app_any_have_T": false,
+  "raw_orders_ist_min": "2026-08-03 06:00:31",
+  "raw_orders_ist_max": "2026-11-23 05:03:47",
+  "app_raw_min": "2026-08-03 06:00:31",
+  "app_raw_max": "2026-11-23 04:33:26",
+  "legacy_utc_min": "2026-08-03 00:30:34",
+  "legacy_utc_max": "2026-11-22 23:33:47",
+  "hourly_profile_correlation_app_vs_legacy_raw_utc": -0.042254,
+  "hourly_profile_correlation_app_vs_legacy_converted_ist": 0.999493,
+  "raw_app_hours": {
+    "0": 9502,
+    "1": 7134,
+    "2": 4461,
+    "3": 2697,
+    "4": 396,
+    "5": 239,
+    "6": 2506,
+    "7": 4496,
+    "8": 6409,
+    "9": 8790,
+    "10": 10559,
+    "11": 12658,
+    "12": 12750,
+    "13": 10580,
+    "14": 10822,
+    "15": 10702,
+    "16": 13098,
+    "17": 15245,
+    "18": 16989,
+    "19": 19431,
+    "20": 19219,
+    "21": 17246,
+    "22": 13219,
+    "23": 8877
+  },
+  "raw_legacy_utc_hours": {
+    "0": 549,
+    "1": 1535,
+    "2": 2289,
+    "3": 3131,
+    "4": 4123,
+    "5": 4960,
+    "6": 5436,
+    "7": 5034,
+    "8": 4533,
+    "9": 4630,
+    "10": 5174,
+    "11": 6003,
+    "12": 7107,
+    "13": 7966,
+    "14": 8331,
+    "15": 7908,
+    "16": 6525,
+    "17": 4688,
+    "18": 3962,
+    "19": 3581,
+    "20": 2401,
+    "21": 1572,
+    "22": 650,
+    "23": 136
+  },
+  "norm_legacy_ist_hours": {
+    "0": 4135,
+    "1": 2965,
+    "2": 1940,
+    "3": 1166,
+    "4": 168,
+    "5": 110,
+    "6": 1042,
+    "7": 1933,
+    "8": 2712,
+    "9": 3645,
+    "10": 4537,
+    "11": 5400,
+    "12": 5450,
+    "13": 4524,
+    "14": 4561,
+    "15": 4632,
+    "16": 5707,
+    "17": 6493,
+    "18": 7582,
+    "19": 8335,
+    "20": 8331,
+    "21": 7469,
+    "22": 5670,
+    "23": 3717
+  },
+  "boundary_minutes": {
+    "23:59": {
+      "count": 2,
+      "example_utc": "2026-09-19T23:59:53Z",
+      "example_ist": "2026-09-20 05:29:53",
+      "is_night_ist": false,
+      "contains_report_example": true
+    },
+    "00:00": {
+      "count": 1,
+      "example_utc": "2026-08-07T00:00:40Z",
+      "example_ist": "2026-08-07 05:30:40",
+      "is_night_ist": false,
+      "contains_report_example": true
+    },
+    "18:29": {
+      "count": 65,
+      "example_utc": "2026-08-07T18:29:21Z",
+      "example_ist": "2026-08-07 23:59:21",
+      "is_night_ist": false,
+      "contains_report_example": true
+    },
+    "18:30": {
+      "count": 70,
+      "example_utc": "2026-08-21T18:30:38Z",
+      "example_ist": "2026-08-22 00:00:38",
+      "is_night_ist": true,
+      "contains_report_example": true
+    }
+  },
+  "post_launch_cohort": {
+    "delivered_orders": 173726,
+    "true_night_orders": 29343,
+    "true_night_pct": 16.8904,
+    "wrong_utc_as_ist_night_orders": 23876,
+    "wrong_utc_as_ist_night_pct": 13.7435,
+    "true_night_labelled_day": 8769,
+    "true_day_labelled_night": 3302,
+    "unfiltered_wrong_cohort_count": 173555,
+    "unfiltered_wrong_cohort_night_count": 23876
+  },
+  "refund_timing": {
+    "refund_earlier_than_original": 0,
+    "diff_hours_unique": [
+      6.0
+    ]
+  },
+  "cutoff_checks": {
+    "cutoff_ist": "2026-11-23 00:00:00",
+    "post_cutoff_delivered": 0,
+    "post_cutoff_cancelled": 0,
+    "post_cutoff_refund_events": 36
+  },
+  "pre_launch_night_orders": {
+    "delivered": 0,
+    "cancelled": 0
+  },
+  "pre_launch_delivered_hours": {
+    "6": 1465,
+    "7": 2871,
+    "8": 4254,
+    "9": 5931,
+    "10": 7267,
+    "11": 8592,
+    "12": 8699,
+    "13": 7230,
+    "14": 7155,
+    "15": 7170,
+    "16": 8772,
+    "17": 10215,
+    "18": 11505,
+    "19": 12956,
+    "20": 13084,
+    "21": 11572,
+    "22": 8817,
+    "23": 5700
+  },
+  "post_launch_delivered_hours": {
+    "0": 12281,
+    "1": 8796,
+    "2": 5303,
+    "3": 2963,
+    "6": 1407,
+    "7": 2922,
+    "8": 4297,
+    "9": 5903,
+    "10": 7253,
+    "11": 8763,
+    "12": 8742,
+    "13": 7191,
+    "14": 7345,
+    "15": 7226,
+    "16": 8931,
+    "17": 10199,
+    "18": 11572,
+    "19": 13255,
+    "20": 13008,
+    "21": 11713,
+    "22": 8833,
+    "23": 5823
+  }
+}

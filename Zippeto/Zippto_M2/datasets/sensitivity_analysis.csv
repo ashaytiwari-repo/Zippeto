@@ -1,0 +1,19 @@
+scenario,label,night_orders_in_scenario,night_cm_total,night_cm_per_order,overall_cm_total,overall_cm_per_order,change_in_night_cm_vs_actual,note
+Current fixed cost,Actual,29343,-631513.429600,-21.521775,13398800.329600,77.126051,0.000000,fixed cost only; rider and packaging unchanged
+Fixed store cost -10%,Scenario,29343,-425433.429600,-14.498634,13604880.329600,78.312287,206080.000000,fixed cost only; rider and packaging unchanged
+Fixed store cost -20%,Scenario,29343,-219353.429600,-7.475494,13810960.329600,79.498523,412160.000000,fixed cost only; rider and packaging unchanged
+Fixed store cost -30%,Scenario,29343,-13273.429600,-0.452354,14017040.329600,80.684758,618240.000000,fixed cost only; rider and packaging unchanged
+Fixed cost at break-even level,Scenario,29343,0.000000,0.000000,14030313.759200,80.761163,631513.429600,"fixed cost per store-night that makes night CM = 0 (Rs1,595.19)"
+Close 1 lowest-contribution night store(s),Scenario,28083,-563699.937200,-20.072640,13466613.822000,78.082717,67813.492400,"their 1,260 night orders are lost (not re-routed); no location data to model re-routing"
+Close 2 lowest-contribution night store(s),Scenario,26743,-496263.120000,-18.556748,13534050.639200,79.088219,135250.309600,"their 2,600 night orders are lost (not re-routed); no location data to model re-routing"
+Close 3 lowest-contribution night store(s),Scenario,25474,-428846.489600,-16.834674,13601467.269600,80.075989,202666.940000,"their 3,869 night orders are lost (not re-routed); no location data to model re-routing"
+Close 4 lowest-contribution night store(s),Scenario,24234,-361825.914000,-14.930507,13668487.845200,81.062336,269687.515600,"their 5,109 night orders are lost (not re-routed); no location data to model re-routing"
+Close 5 lowest-contribution night store(s),Scenario,22912,-295534.253200,-12.898667,13734779.506000,82.099163,335979.176400,"their 6,431 night orders are lost (not re-routed); no location data to model re-routing"
+Close 6 lowest-contribution night store(s),Scenario,21649,-229464.098600,-10.599293,13800849.660600,83.121625,402049.331000,"their 7,694 night orders are lost (not re-routed); no location data to model re-routing"
+Close 7 lowest-contribution night store(s),Scenario,20341,-165229.255200,-8.122966,13865084.504000,84.171611,466284.174400,"their 9,002 night orders are lost (not re-routed); no location data to model re-routing"
+Close 8 lowest-contribution night store(s),Scenario,19043,-102237.303400,-5.368760,13928076.455800,85.225585,529276.126200,"their 10,300 night orders are lost (not re-routed); no location data to model re-routing"
+Close all 15 stores with negative night contribution,Scenario,2588,636.616400,0.245988,14030950.375600,95.467476,632150.046000,orders at closed stores lost
+Remove free-delivery waiver at night (fee Rs25 for all night orders),Scenario,29343,-237663.429600,-8.099493,13792650.329600,79.393127,393850.000000,"+Rs25 x 15,754 waived orders; assumes order volume unchanged (experiment shows volume may fall)"
+Night rider cost -10% (separate scenario),Scenario,29343,-461324.029600,-15.721775,13568989.729600,78.105694,170189.400000,"rider cost lever, separate from fixed-cost scenarios"
+Night rider cost -20% (separate scenario),Scenario,29343,-291134.629600,-9.921775,13739179.129600,79.085336,340378.800000,"rider cost lever, separate from fixed-cost scenarios"
+Revert free-delivery group to control terms (Rs25 fee; volume falls to control per-user rate),Scenario,27305,-368265.525385,-13.487110,13662048.233815,79.574858,263247.904215,"uses the randomised experiment: night orders fall to ~27,305; per-order fixed cost allocation would rise; day volume held at actual"

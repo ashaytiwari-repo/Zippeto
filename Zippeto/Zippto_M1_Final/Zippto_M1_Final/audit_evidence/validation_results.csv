@@ -1,0 +1,33 @@
+check_id,validation_check,actual_value,expected_value,result,engine
+ORIG-01,Raw rows failing explicit field-level validity rules,0.0,0,PASS,Python + DuckDB SQL
+ORIG-02,Duplicate order_id in fact_orders,0.0,0,PASS,Python + DuckDB SQL
+ORIG-03,Non-delivered rows in fact_orders,0.0,0,PASS,Python + DuckDB SQL
+ORIG-04,Test rows in fact_orders,0.0,0,PASS,Python + DuckDB SQL
+ORIG-05,Null IST timestamps in fact_orders,0.0,0,PASS,Python + DuckDB SQL
+ORIG-06,Non-canonical cities in fact_orders,0.0,0,PASS,Python + DuckDB SQL
+ORIG-07,Refund rows inside fact_orders,0.0,0,PASS,Python + DuckDB SQL
+ORIG-08,Refunds without delivered original,0.0,0,PASS,Python + DuckDB SQL
+ORIG-09,Duplicate original_order_id in fact_refunds,0.0,0,PASS,Python + DuckDB SQL
+ORIG-10,Delivered rows with null delivered_minutes,0.0,0,PASS,Python + DuckDB SQL
+ORIG-11,Foreign-key orphans across non-test rows,0.0,0,PASS,Python + DuckDB SQL
+ORIG-12,Dimension city mismatches across non-test rows,0.0,0,PASS,Python + DuckDB SQL
+ORIG-13,Pre-launch night delivered orders,0.0,0,PASS,Python + DuckDB SQL
+ORIG-14,Night orders at non-night-enabled stores (delivered),0.0,0,PASS,Python + DuckDB SQL
+ORIG-15,Non-refund order records after 16-week cutoff,0.0,0,PASS,Python + DuckDB SQL
+ORIG-16,Unreconciled raw rows,0.0,0,PASS,Python + DuckDB SQL
+NEW-01,Refund amount exceeding original order GMV,0.0,0,PASS,Python + DuckDB SQL
+NEW-02,Refund timestamp earlier than original order timestamp,0.0,0,PASS,Python + DuckDB SQL
+NEW-03,Refund attribute mismatches vs original order (cust/store/rider/city),0.0,0,PASS,Python
+NEW-04,Non-test orders with discount > GMV,0.0,0,PASS,Python + DuckDB SQL
+NEW-05,Raw test orders with discount > GMV (QA artifact),171.0,0,INFO_ISOLATED,Python + DuckDB SQL
+NEW-06,Null promo_code rows with non-zero discount,0.0,0,PASS,Python + DuckDB SQL
+NEW-07,Non-null promo_code rows with zero discount,0.0,0,PASS,Python + DuckDB SQL
+NEW-08,Duplicate customer assignments in experiment_assignment,0.0,0,PASS,Python + DuckDB SQL
+NEW-09,Inconsistent experiment group across a customer's orders,0.0,0,PASS,Python + DuckDB SQL
+NEW-10,Non-test orders missing experiment assignment,0.0,0,PASS,Python + DuckDB SQL
+NEW-11,Post-launch delivered orders placed before assigned_at,0.0,0,PASS,Python + DuckDB SQL
+NEW-12,Sample Ratio Mismatch (SRM) chi-square p-value (alpha=0.01),0.338879,>= 0.01,PASS,Python
+NEW-13,"Experiment fee compliance (night: fd=0, ctrl=25; day: all=15)",0.0,0,PASS,Python
+NEW-14,Night orders at non-night-enabled stores (cancelled),0.0,0,PASS,Python
+NEW-15,Duplicate groups with conflicting normalized business attributes,0.0,0,PASS,Python + DuckDB SQL
+NEW-16,Customers assigned with zero delivered orders (ITT note),1666.0,Informational,INFO,Python
