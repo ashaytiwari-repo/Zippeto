@@ -1,0 +1,15 @@
+{
+ "day_customers": 36352,
+ "day_repeat_rate_pct": 80.20191461267606,
+ "day_orders_per_day_customer": 3.971803477112676,
+ "day_orders_per_user_night_customers": 3.4391168599464765,
+ "day_orders_per_user_other_customers": 3.437303221118915,
+ "day_repeat_rate_first4w_pct": 88.02722456916784,
+ "day_first4w_n": 29826,
+ "refund_gmv_rate_by_city_all_pct": {
+  "Bengaluru": 1.9250517243347316,
+  "Gurugram": 1.8616877388578645,
+  "Hyderabad": 1.80485462859352,
+  "Mumbai": 1.879815012345606
+ }
+}

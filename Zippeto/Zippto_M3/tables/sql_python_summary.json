@@ -1,0 +1,22 @@
+{
+ "values_compared": 342,
+ "mismatches": 0,
+ "columns_checked": 124,
+ "questions": [
+  "q01_total_delivered",
+  "q02_net_gmv_by_city",
+  "q03_night_share",
+  "q04_aov",
+  "q05_on_time",
+  "q06_contribution",
+  "q07_night_cm_by_city",
+  "q08_night_repeat",
+  "q08b_night_repeat_by_group",
+  "q09_refunds",
+  "q10_duplicates",
+  "q10b_duplicate_categories",
+  "q11_utc_rows",
+  "q11b_night_misclassification",
+  "q12_experiment"
+ ]
+}

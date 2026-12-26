@@ -1,0 +1,2 @@
+assignment_rows	unique_customers	duplicate_rows	customers_in_both_groups	unassigned_customers	unmatched_orders	distinct_assignment_dates	treatment	control	srm_chi2
+42000	42000	0	0	0	0	1	21098	20902	0.9146666666666666

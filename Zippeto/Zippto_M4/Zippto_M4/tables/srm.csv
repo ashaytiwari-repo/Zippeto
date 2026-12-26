@@ -1,0 +1,3 @@
+group,expected,actual,allocation_pct
+free_delivery,21000.000000,21098,50.233333
+control,21000.000000,20902,49.766667

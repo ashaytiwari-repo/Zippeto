@@ -1,0 +1,9 @@
+body{font-family:"DejaVu Sans",Arial,sans-serif;font-size:9.6pt;line-height:1.42;color:#1d2433;margin:0}
+h1{font-size:25pt;color:#14304f;margin:6px 0 0 0;border:none} h2{font-size:14.5pt;color:#fff;background:#14304f;padding:5px 10px;margin-top:26px;page-break-after:avoid;border-radius:3px}
+h3{font-size:11pt;color:#0f8b8d;border-bottom:1.5px solid #0f8b8d;padding-bottom:2px;page-break-after:avoid}
+.cover{background:linear-gradient(#14304f,#14304f);color:#fff;padding:60px 40px;margin-bottom:20px;border-radius:4px;page-break-after:always;min-height:380px}
+.cover h1{color:#fff;font-size:30pt} .cover h2{background:none;color:#7fd1d3;font-size:17pt;margin-top:8px;padding:0} .cover p,.cover strong{color:#e9edf1;font-size:11pt}
+blockquote{border-left:6px solid #d9790b;background:#fdf3e7;margin:12px 0;padding:8px 14px;border-radius:2px} blockquote p{margin:4px 0}
+table{border-collapse:collapse;font-size:7.8pt;margin:9px 0;width:100%} th{background:#14304f;color:#fff;padding:4px 6px;text-align:right;vertical-align:bottom} td{padding:3px 6px;border-bottom:1px solid #dde;vertical-align:top} tr:nth-child(even) td{background:#f1f5f8} th:first-child,td:first-child{text-align:left}
+img{max-width:80%;display:block;margin:10px auto;page-break-inside:avoid} code{font-size:8pt;background:#eef;padding:0 2px} pre{font-size:7.4pt;background:#f1f5f8;padding:6px;white-space:pre-wrap;border:1px solid #dde} pre code{background:none}
+p,li{orphans:3;widows:3} em{color:#333}

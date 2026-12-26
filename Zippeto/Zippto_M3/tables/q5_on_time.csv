@@ -1,0 +1,5 @@
+scope,segment,valid_orders,on_time_orders,on_time_pct,late_pct,promise_minutes,avg_delivered_minutes,within_10min_pct,avg_minutes_late
+all_16_weeks,Night,29343,23566,80.312170,19.687830,15,12.514399,28.350884,2.474468
+all_16_weeks,Day,287638,191420,66.548926,33.451074,10,9.121097,66.548926,2.837858
+since_launch,Night,29343,23566,80.312170,19.687830,15,12.514399,28.350884,2.474468
+since_launch,Day,144383,96136,66.584016,33.415984,10,9.121946,66.584016,2.846353

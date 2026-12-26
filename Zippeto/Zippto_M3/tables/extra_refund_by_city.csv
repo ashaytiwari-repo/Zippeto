@@ -1,0 +1,9 @@
+city,segment,delivered_orders,refunded_orders,refund_order_rate_pct,refund_gmv_rate_pct
+Bengaluru,Day,48679,1452,2.9828,1.8287
+Bengaluru,Night,10070,466,4.6276,2.7838
+Gurugram,Day,25770,762,2.9569,1.7930
+Gurugram,Night,5239,241,4.6001,2.7317
+Hyderabad,Day,25581,766,2.9944,1.7601
+Hyderabad,Night,5061,210,4.1494,2.4048
+Mumbai,Day,44353,1340,3.0212,1.8295
+Mumbai,Night,8973,440,4.9036,2.8166

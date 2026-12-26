@@ -1,0 +1,14 @@
+Item,Count
+Rows in assignment table,42000
+Duplicate / multiple assignment rows,0
+Unique assigned customers (eligible = valid experiment population),42000
+Unmatched customers (assigned but not in customers table),0
+"Delivered orders in cleaned fact table (all 16 weeks, test excluded)",316981
+"  of which pre-assignment (3 Aug - 27 Sep), used for baseline only",143255
+  of which post-assignment day orders,144383
+  of which post-assignment night orders (analysis orders),29343
+Test orders removed in M1 (excluded),900
+Cancelled and refund rows kept outside the delivered table (M1),"8661 cancelled, 10005 refunds"
+Final analysis population (ITT customers),42000
+  treatment (free_delivery),21098
+  control,20902

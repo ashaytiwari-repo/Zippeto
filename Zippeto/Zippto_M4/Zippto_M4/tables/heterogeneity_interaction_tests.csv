@@ -1,0 +1,13 @@
+dimension,outcome,interaction_p
+City,conv,0.379306
+City,orders,0.320881
+City,vc,0.604039
+Tenure at assignment,conv,0.764055
+Tenure at assignment,orders,0.410130
+Tenure at assignment,vc,0.493800
+Historical order frequency,conv,0.080918
+Historical order frequency,orders,0.102585
+Historical order frequency,vc,0.193451
+Prior activity,conv,0.022613
+Prior activity,orders,0.026736
+Prior activity,vc,0.039437

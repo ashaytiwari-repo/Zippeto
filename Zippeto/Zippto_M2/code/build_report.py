@@ -1,5 +1,5 @@
-#!/usr/bin/env python3
-"""Builds report/M2_Financial_Analysis_Report.md from datasets/*.csv and results.json (no typed-in results)."""
+
+
 from pathlib import Path
 import json, math
 import numpy as np, pandas as pd

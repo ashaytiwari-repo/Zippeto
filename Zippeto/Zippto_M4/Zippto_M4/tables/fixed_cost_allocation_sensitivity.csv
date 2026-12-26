@@ -1,0 +1,3 @@
+group,orders,fixed_alloc,customers,fixed_per_customer,vc_per_customer,cm_after_allocated_fixed_per_customer
+control,13589,954374.508401,20902,45.659483,40.298440,-5.361043
+free_delivery,15754,1106425.491599,21098,52.442198,27.821053,-24.621145

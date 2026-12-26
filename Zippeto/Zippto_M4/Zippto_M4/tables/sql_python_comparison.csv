@@ -1,0 +1,247 @@
+file,key,column,python,sql,result
+m4_01,all,assignment_rows,42000.0,42000.0,MATCH
+m4_01,all,unique_customers,42000.0,42000.0,MATCH
+m4_01,all,duplicate_rows,0.0,0.0,MATCH
+m4_01,all,customers_in_both_groups,0.0,0.0,MATCH
+m4_01,all,unassigned_customers,0.0,0.0,MATCH
+m4_01,all,unmatched_orders,0.0,0.0,MATCH
+m4_01,all,distinct_assignment_dates,1.0,1.0,MATCH
+m4_01,all,treatment,21098.0,21098.0,MATCH
+m4_01,all,control,20902.0,20902.0,MATCH
+m4_01,all,srm_chi2,0.9146666666666666,0.9146666666666666,MATCH
+m4_02,free_delivery,customers,21098.0,21098.0,MATCH
+m4_02,free_delivery,converters,4542.0,4542.0,MATCH
+m4_02,free_delivery,conversion,21.528106929566786,21.528106929567,MATCH
+m4_02,free_delivery,orders,15754.0,15754.0,MATCH
+m4_02,free_delivery,orders_per_customer,0.74670584889563,0.746705848896,MATCH
+m4_02,free_delivery,two_plus_pct,18.968622618257655,18.968622618258,MATCH
+m4_02,free_delivery,three_plus_pct,14.513224002275097,14.513224002275,MATCH
+m4_02,free_delivery,gmv,7491593.210000001,7491593.21,MATCH
+m4_02,free_delivery,aov,475.53594071346964,475.5359407134696,MATCH
+m4_02,free_delivery,gmv_per_customer,355.0854682908333,355.08546829083326,MATCH
+m4_02,free_delivery,net_revenue,1610978.5802,1610978.5802,MATCH
+m4_02,free_delivery,fee_revenue,0.0,0.0,MATCH
+m4_02,free_delivery,rider_cost,913732.0,913732.0,MATCH
+m4_02,free_delivery,packaging_cost,110278.0,110278.0,MATCH
+m4_02,free_delivery,vc,586968.5802,586968.5802,MATCH
+m4_02,free_delivery,vc_per_customer,27.821053189875816,27.821053189875816,MATCH
+m4_02,free_delivery,vc_per_order,37.25838391519614,37.25838391519614,MATCH
+m4_02,free_delivery,vc_margin_pct,36.43552977142185,36.43552977142185,MATCH
+m4_02,free_delivery,refunded_orders,738.0,738.0,MATCH
+m4_02,free_delivery,refund_amount,202636.01,202636.01,MATCH
+m4_02,free_delivery,fee_per_customer,0.0,0.0,MATCH
+m4_02,free_delivery,day_orders_per_customer,3.4539292823964356,3.453929282396,MATCH
+m4_02,control,customers,20902.0,20902.0,MATCH
+m4_02,control,converters,4426.0,4426.0,MATCH
+m4_02,control,conversion,21.17500717634676,21.175007176347,MATCH
+m4_02,control,orders,13589.0,13589.0,MATCH
+m4_02,control,orders_per_customer,0.6501291742416994,0.650129174242,MATCH
+m4_02,control,two_plus_pct,17.629891876375467,17.629891876375,MATCH
+m4_02,control,three_plus_pct,12.290689886135297,12.290689886135,MATCH
+m4_02,control,gmv,6448561.05,6448561.05,MATCH
+m4_02,control,aov,474.54272205460296,474.54272205460296,MATCH
+m4_02,control,gmv_per_customer,308.5140680317673,308.5140680317673,MATCH
+m4_02,control,net_revenue,1725602.9902,1725602.9902,MATCH
+m4_02,control,fee_revenue,339725.0,339725.0,MATCH
+m4_02,control,rider_cost,788162.0,788162.0,MATCH
+m4_02,control,packaging_cost,95123.0,95123.0,MATCH
+m4_02,control,vc,842317.9902,842317.9902,MATCH
+m4_02,control,vc_per_customer,40.298439871782605,40.298439871782605,MATCH
+m4_02,control,vc_per_order,61.98528149238354,61.98528149238354,MATCH
+m4_02,control,vc_margin_pct,48.81296537985102,48.81296537985102,MATCH
+m4_02,control,refunded_orders,619.0,619.0,MATCH
+m4_02,control,refund_amount,176362.27000000002,176362.27,MATCH
+m4_02,control,fee_per_customer,16.253229356042485,16.25322935604248,MATCH
+m4_02,control,day_orders_per_customer,3.421299397186872,3.421299397187,MATCH
+m4_03,free_delivery wk1,customers,21098.0,21098.0,MATCH
+m4_03,free_delivery wk1,converters,1809.0,1809.0,MATCH
+m4_03,free_delivery wk1,conv_pct,8.574272,8.574272442886,MATCH
+m4_03,free_delivery wk1,orders,2287.0,2287.0,MATCH
+m4_03,free_delivery wk1,orders_per_cust,0.108399,0.10839890037,MATCH
+m4_03,free_delivery wk1,gmv,1081523.3,1081523.3,MATCH
+m4_03,free_delivery wk1,gmv_per_cust,51.261887,51.2618873826903,MATCH
+m4_03,free_delivery wk1,vc,83762.0794,83762.0794,MATCH
+m4_03,free_delivery wk1,vc_per_cust,3.970143,3.970143113091288,MATCH
+m4_03,control wk1,customers,20902.0,20902.0,MATCH
+m4_03,control wk1,converters,1382.0,1382.0,MATCH
+m4_03,control wk1,conv_pct,6.611807,6.611807482538,MATCH
+m4_03,control wk1,orders,1659.0,1659.0,MATCH
+m4_03,control wk1,orders_per_cust,0.07937,0.079370395177,MATCH
+m4_03,control wk1,gmv,768926.56,768926.56,MATCH
+m4_03,control wk1,gmv_per_cust,36.787224,36.78722418907282,MATCH
+m4_03,control wk1,vc,99030.5176,99030.5176,MATCH
+m4_03,control wk1,vc_per_cust,4.737849,4.7378488948426,MATCH
+m4_03,free_delivery wk2,customers,21098.0,21098.0,MATCH
+m4_03,free_delivery wk2,converters,1718.0,1718.0,MATCH
+m4_03,free_delivery wk2,conv_pct,8.142952,8.142951938572,MATCH
+m4_03,free_delivery wk2,orders,2117.0,2117.0,MATCH
+m4_03,free_delivery wk2,orders_per_cust,0.100341,0.100341264575,MATCH
+m4_03,free_delivery wk2,gmv,1015900.78,1015900.78,MATCH
+m4_03,free_delivery wk2,gmv_per_cust,48.151521,48.15152052327235,MATCH
+m4_03,free_delivery wk2,vc,80924.52,80924.52,MATCH
+m4_03,free_delivery wk2,vc_per_cust,3.835649,3.8356488766707746,MATCH
+m4_03,control wk2,customers,20902.0,20902.0,MATCH
+m4_03,control wk2,converters,1410.0,1410.0,MATCH
+m4_03,control wk2,conv_pct,6.745766,6.745765955411,MATCH
+m4_03,control wk2,orders,1649.0,1649.0,MATCH
+m4_03,control wk2,orders_per_cust,0.078892,0.07889197206,MATCH
+m4_03,control wk2,gmv,794631.93,794631.93,MATCH
+m4_03,control wk2,gmv_per_cust,38.017029,38.0170285140178,MATCH
+m4_03,control wk2,vc,104768.3336,104768.3336,MATCH
+m4_03,control wk2,vc_per_cust,5.012359,5.012359276624246,MATCH
+m4_03,free_delivery wk3,customers,21098.0,21098.0,MATCH
+m4_03,free_delivery wk3,converters,1618.0,1618.0,MATCH
+m4_03,free_delivery wk3,conv_pct,7.668973,7.668973362404,MATCH
+m4_03,free_delivery wk3,orders,2012.0,2012.0,MATCH
+m4_03,free_delivery wk3,orders_per_cust,0.095364,0.095364489525,MATCH
+m4_03,free_delivery wk3,gmv,951290.25,951290.25,MATCH
+m4_03,free_delivery wk3,gmv_per_cust,45.08912,45.08911982178406,MATCH
+m4_03,free_delivery wk3,vc,73987.0944,73987.0944,MATCH
+m4_03,free_delivery wk3,vc_per_cust,3.50683,3.5068297658545835,MATCH
+m4_03,control wk3,customers,20902.0,20902.0,MATCH
+m4_03,control wk3,converters,1481.0,1481.0,MATCH
+m4_03,control wk3,conv_pct,7.085446,7.085446368769,MATCH
+m4_03,control wk3,orders,1779.0,1779.0,MATCH
+m4_03,control wk3,orders_per_cust,0.085111,0.085111472586,MATCH
+m4_03,control wk3,gmv,845116.54,845116.54,MATCH
+m4_03,control wk3,gmv_per_cust,40.432329,40.43232896373553,MATCH
+m4_03,control wk3,vc,109993.852,109993.852,MATCH
+m4_03,control wk3,vc_per_cust,5.26236,5.262360156922783,MATCH
+m4_03,free_delivery wk4,customers,21098.0,21098.0,MATCH
+m4_03,free_delivery wk4,converters,1579.0,1579.0,MATCH
+m4_03,free_delivery wk4,conv_pct,7.484122,7.484121717698,MATCH
+m4_03,free_delivery wk4,orders,1908.0,1908.0,MATCH
+m4_03,free_delivery wk4,orders_per_cust,0.090435,0.090435112333,MATCH
+m4_03,free_delivery wk4,gmv,906805.0,906805.0,MATCH
+m4_03,free_delivery wk4,gmv_per_cust,42.980614,42.98061427623471,MATCH
+m4_03,free_delivery wk4,vc,71060.5318,71060.5318,MATCH
+m4_03,free_delivery wk4,vc_per_cust,3.368117,3.3681169684330268,MATCH
+m4_03,control wk4,customers,20902.0,20902.0,MATCH
+m4_03,control wk4,converters,1410.0,1410.0,MATCH
+m4_03,control wk4,conv_pct,6.745766,6.745765955411,MATCH
+m4_03,control wk4,orders,1652.0,1652.0,MATCH
+m4_03,control wk4,orders_per_cust,0.079035,0.079035498995,MATCH
+m4_03,control wk4,gmv,779881.26,779881.26,MATCH
+m4_03,control wk4,gmv_per_cust,37.311322,37.31132236149651,MATCH
+m4_03,control wk4,vc,101731.6968,101731.6968,MATCH
+m4_03,control wk4,vc_per_cust,4.86708,4.867079552195961,MATCH
+m4_03,free_delivery wk5,customers,21098.0,21098.0,MATCH
+m4_03,free_delivery wk5,converters,1543.0,1543.0,MATCH
+m4_03,free_delivery wk5,conv_pct,7.313489,7.313489430278,MATCH
+m4_03,free_delivery wk5,orders,1863.0,1863.0,MATCH
+m4_03,free_delivery wk5,orders_per_cust,0.088302,0.08830220874,MATCH
+m4_03,free_delivery wk5,gmv,887892.87,887892.87,MATCH
+m4_03,free_delivery wk5,gmv_per_cust,42.08422,42.08421983126363,MATCH
+m4_03,free_delivery wk5,vc,69912.036,69912.036,MATCH
+m4_03,free_delivery wk5,vc_per_cust,3.313681,3.313680728031093,MATCH
+m4_03,control wk5,customers,20902.0,20902.0,MATCH
+m4_03,control wk5,converters,1418.0,1418.0,MATCH
+m4_03,control wk5,conv_pct,6.78404,6.784039804803,MATCH
+m4_03,control wk5,orders,1675.0,1675.0,MATCH
+m4_03,control wk5,orders_per_cust,0.080136,0.080135872165,MATCH
+m4_03,control wk5,gmv,794944.59,794944.59,MATCH
+m4_03,control wk5,gmv_per_cust,38.031987,38.03198689120658,MATCH
+m4_03,control wk5,vc,103758.709,103758.709,MATCH
+m4_03,control wk5,vc_per_cust,4.964057,4.964056501770165,MATCH
+m4_03,free_delivery wk6,customers,21098.0,21098.0,MATCH
+m4_03,free_delivery wk6,converters,1591.0,1591.0,MATCH
+m4_03,free_delivery wk6,conv_pct,7.540999,7.540999146839,MATCH
+m4_03,free_delivery wk6,orders,1934.0,1934.0,MATCH
+m4_03,free_delivery wk6,orders_per_cust,0.091667,0.091667456631,MATCH
+m4_03,free_delivery wk6,gmv,925685.77,925685.77,MATCH
+m4_03,free_delivery wk6,gmv_per_cust,43.875522,43.87552232439094,MATCH
+m4_03,free_delivery wk6,vc,73215.8238,73215.8238,MATCH
+m4_03,free_delivery wk6,vc_per_cust,3.470273,3.470273191771732,MATCH
+m4_03,control wk6,customers,20902.0,20902.0,MATCH
+m4_03,control wk6,converters,1440.0,1440.0,MATCH
+m4_03,control wk6,conv_pct,6.889293,6.889292890632,MATCH
+m4_03,control wk6,orders,1703.0,1703.0,MATCH
+m4_03,control wk6,orders_per_cust,0.081475,0.081475456894,MATCH
+m4_03,control wk6,gmv,812093.77,812093.77,MATCH
+m4_03,control wk6,gmv_per_cust,38.852443,38.85244330686059,MATCH
+m4_03,control wk6,vc,106540.8534,106540.8534,MATCH
+m4_03,control wk6,vc_per_cust,5.097161,5.0971607214620605,MATCH
+m4_03,free_delivery wk7,customers,21098.0,21098.0,MATCH
+m4_03,free_delivery wk7,converters,1517.0,1517.0,MATCH
+m4_03,free_delivery wk7,conv_pct,7.190255,7.190255000474,MATCH
+m4_03,free_delivery wk7,orders,1856.0,1856.0,MATCH
+m4_03,free_delivery wk7,orders_per_cust,0.08797,0.087970423737,MATCH
+m4_03,free_delivery wk7,gmv,876407.76,876407.76,MATCH
+m4_03,free_delivery wk7,gmv_per_cust,41.53985,41.53985022276993,MATCH
+m4_03,free_delivery wk7,vc,67885.7352,67885.7352,MATCH
+m4_03,free_delivery wk7,vc_per_cust,3.217638,3.2176384112238128,MATCH
+m4_03,control wk7,customers,20902.0,20902.0,MATCH
+m4_03,control wk7,converters,1415.0,1415.0,MATCH
+m4_03,control wk7,conv_pct,6.769687,6.769687111281,MATCH
+m4_03,control wk7,orders,1711.0,1711.0,MATCH
+m4_03,control wk7,orders_per_cust,0.081858,0.081858195388,MATCH
+m4_03,control wk7,gmv,810317.94,810317.94,MATCH
+m4_03,control wk7,gmv_per_cust,38.767483,38.76748349440245,MATCH
+m4_03,control wk7,vc,105534.6448,105534.6448,MATCH
+m4_03,control wk7,vc_per_cust,5.049021,5.049021375944886,MATCH
+m4_03,free_delivery wk8,customers,21098.0,21098.0,MATCH
+m4_03,free_delivery wk8,converters,1461.0,1461.0,MATCH
+m4_03,free_delivery wk8,conv_pct,6.924827,6.92482699782,MATCH
+m4_03,free_delivery wk8,orders,1777.0,1777.0,MATCH
+m4_03,free_delivery wk8,orders_per_cust,0.084226,0.084225992985,MATCH
+m4_03,free_delivery wk8,gmv,846087.48,846087.48,MATCH
+m4_03,free_delivery wk8,gmv_per_cust,40.102734,40.10273390842734,MATCH
+m4_03,free_delivery wk8,vc,66220.7596,66220.7596,MATCH
+m4_03,free_delivery wk8,vc_per_cust,3.138722,3.138722134799507,MATCH
+m4_03,control wk8,customers,20902.0,20902.0,MATCH
+m4_03,control wk8,converters,1498.0,1498.0,MATCH
+m4_03,control wk8,conv_pct,7.166778,7.166778298727,MATCH
+m4_03,control wk8,orders,1761.0,1761.0,MATCH
+m4_03,control wk8,orders_per_cust,0.08425,0.084250310975,MATCH
+m4_03,control wk8,gmv,842648.46,842648.46,MATCH
+m4_03,control wk8,gmv_per_cust,40.31425,40.31425031097503,MATCH
+m4_03,control wk8,vc,110959.383,110959.383,MATCH
+m4_03,control wk8,vc_per_cust,5.308553,5.308553392019903,MATCH
+m4_04,free_delivery,tenure_days,253.617168,253.617167504029,MATCH
+m4_04,free_delivery,pre_orders,3.407574,3.407574177647,MATCH
+m4_04,free_delivery,pre_gmv,1961.779445,1961.7794449710875,MATCH
+m4_04,free_delivery,share_pre_order,0.868187,0.868186557968,MATCH
+m4_04,control,tenure_days,256.568797,256.568797244283,MATCH
+m4_04,control,pre_orders,3.414123,3.414123050426,MATCH
+m4_04,control,pre_gmv,1972.910632,1972.910631996938,MATCH
+m4_04,control,share_pre_order,0.857669,0.857669122572,MATCH
+m4_05,Bengaluru free_delivery,customers,7255.0,7255.0,MATCH
+m4_05,Bengaluru free_delivery,conv_pct,21.337009,21.337008959338,MATCH
+m4_05,Bengaluru free_delivery,orders_pc,0.735906,0.735906271537,MATCH
+m4_05,Bengaluru free_delivery,gmv_pc,353.65848,353.6584796691937,MATCH
+m4_05,Bengaluru free_delivery,vc_pc,28.237534,28.237533756030324,MATCH
+m4_05,Bengaluru control,customers,7119.0,7119.0,MATCH
+m4_05,Bengaluru control,conv_pct,21.646299,21.646298637449,MATCH
+m4_05,Bengaluru control,orders_pc,0.66456,0.664559629161,MATCH
+m4_05,Bengaluru control,gmv_pc,314.768083,314.7680825958702,MATCH
+m4_05,Bengaluru control,vc_pc,41.090177,41.09017696305661,MATCH
+m4_05,Gurugram free_delivery,customers,3729.0,3729.0,MATCH
+m4_05,Gurugram free_delivery,conv_pct,21.533923,21.533923303835,MATCH
+m4_05,Gurugram free_delivery,orders_pc,0.765353,0.765352641459,MATCH
+m4_05,Gurugram free_delivery,gmv_pc,361.337128,361.33712791633144,MATCH
+m4_05,Gurugram free_delivery,vc_pc,27.929187,27.929187449718423,MATCH
+m4_05,Gurugram control,customers,3798.0,3798.0,MATCH
+m4_05,Gurugram control,conv_pct,20.537125,20.537124802528,MATCH
+m4_05,Gurugram control,orders_pc,0.627962,0.627962085308,MATCH
+m4_05,Gurugram control,gmv_pc,295.469302,295.46930226434966,MATCH
+m4_05,Gurugram control,vc_pc,38.354952,38.35495213270142,MATCH
+m4_05,Hyderabad free_delivery,customers,3727.0,3727.0,MATCH
+m4_05,Hyderabad free_delivery,conv_pct,20.740542,20.740541990877,MATCH
+m4_05,Hyderabad free_delivery,orders_pc,0.712369,0.712369197746,MATCH
+m4_05,Hyderabad free_delivery,gmv_pc,338.98912,338.98911993560506,MATCH
+m4_05,Hyderabad free_delivery,vc_pc,26.578418,26.57841792326268,MATCH
+m4_05,Hyderabad control,customers,3731.0,3731.0,MATCH
+m4_05,Hyderabad control,conv_pct,21.093541,21.093540605736,MATCH
+m4_05,Hyderabad control,orders_pc,0.644867,0.644867327794,MATCH
+m4_05,Hyderabad control,gmv_pc,310.055307,310.0553068882337,MATCH
+m4_05,Hyderabad control,vc_pc,40.805699,40.80569874028411,MATCH
+m4_05,Mumbai free_delivery,customers,6387.0,6387.0,MATCH
+m4_05,Mumbai free_delivery,conv_pct,22.201346,22.201346485048,MATCH
+m4_05,Mumbai free_delivery,orders_pc,0.768123,0.768122749335,MATCH
+m4_05,Mumbai free_delivery,gmv_pc,362.44909,362.4490903397526,MATCH
+m4_05,Mumbai free_delivery,vc_pc,28.009953,28.00995290433693,MATCH
+m4_05,Mumbai control,customers,6254.0,6254.0,MATCH
+m4_05,Mumbai control,conv_pct,21.074512,21.07451231212,MATCH
+m4_05,Mumbai control,orders_pc,0.650304,0.650303805564,MATCH
+m4_05,Mumbai control,gmv_pc,308.397555,308.3975551646946,MATCH
+m4_05,Mumbai control,vc_pc,40.27484,40.27484013431404,MATCH

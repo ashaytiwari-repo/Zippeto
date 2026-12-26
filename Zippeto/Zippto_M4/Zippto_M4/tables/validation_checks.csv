@@ -1,0 +1,25 @@
+check,expected,observed,status,interpretation
+Assignment rows = unique customers (one row per customer),42000 = 42000,42000 / 42000,PASS,"No customer has multiple assignment rows, so none can appear in both groups."
+"Only two group labels: control, free_delivery","{'control','free_delivery'}","{'control', 'free_delivery'}",PASS,Labels confirmed from the data.
+No missing values in assignment table,0,0,PASS,
+"Single assignment date (stable cohort, common exposure start)",2026-09-28,"[datetime.date(2026, 9, 28)]",PASS,All 8 exposure weeks are therefore weeks since assignment.
+Assigned customers = customers dimension (every customer eligible and assigned),42000 = 42000,42000 / 42000,PASS,"No unassigned customer, no assignment to an unknown customer."
+Every delivered order belongs to an assigned customer,0,0,PASS,No unmatched orders.
+Every refund belongs to an assigned customer and links to a delivered order,0,0,PASS,
+Test orders excluded from analysis file,0,0,PASS,900 test orders (customer C_TEST_QA) were removed in M1.
+Test customer is not an assigned customer,C_TEST_QA not in assignment,False,PASS,
+Delivered order IDs unique,0,0,PASS,
+City of every order equals the customer city,0,0,PASS,
+No night order before the assignment date,0,0,PASS,Exposure starts at assignment; pre-period contains no night orders.
+Observation window = 56 whole days (8 complete weeks),2026-09-28 .. 2026-11-22,2026-08-03 .. 2026-11-22 (post: 2026-09-28..2026-11-22),PASS,
+Treatment night orders all have fee Rs0,100% Rs0,100.00% Rs0,PASS,Fee policy followed: no leakage of fees to treatment.
+Control night orders all have fee Rs25,100% Rs25,100.00% Rs25,PASS,Fee policy followed: no free delivery in control.
+Day orders pay Rs15 in both groups,100% Rs15,100.00%,PASS,Treatment affects the night fee only.
+Refunds attach to exactly one delivered order each (no GMV duplication),10005 refunds,10005 orders refunded,PASS,
+Weeks since assignment are 1..8,1..8,1..8,PASS,
+Customer-level frame keeps all assigned customers incl. zero-order,42000,42000 (zero-night-order: 33032),PASS,ITT denominator = all assigned customers.
+Customer-level orders reconcile to order file,29343,29343,PASS,
+Customer-level GMV reconciles to order file,13940154.26,13940154.26,PASS,
+Customer-level contribution reconciles to order file,1429286.57,1429286.57,PASS,
+"Weekly panel = 42,000 customers x 8 weeks",336000,336000,PASS,
+Weekly totals reconcile to overall night orders/GMV/contribution,29343 / 13940154.26 / 1429286.57,29343 / 13940154.26 / 1429286.57,PASS,

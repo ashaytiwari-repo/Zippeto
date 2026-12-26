@@ -1,0 +1,33 @@
+check,reference,reported,recomputed,status
+Q1 delivered orders,M1 reconciliation,316981.000000,316981.000000,MATCH
+Q3 night share since launch %,M1 (16.89%),16.890000,16.890000,MATCH
+Q4 night AOV (since launch),M2 (475.08),475.080000,475.080000,MATCH
+Q4 day AOV (since launch),M2 (575.30),575.300000,575.300000,MATCH
+Q5 night on-time % (since launch),M2 (80.3%),80.300000,80.300000,MATCH
+Q5 day on-time % (all 16 wks),M1 (66.55%),66.550000,66.550000,MATCH
+Q5 day on-time % (since launch),M2 (66.6%),66.600000,66.600000,MATCH
+Q6 night contribution before fixed (INR),"M2 (1,429,287)",1429287.000000,1429287.000000,MATCH
+Q6 night fixed cost (INR),"M2 (2,060,800)",2060800.000000,2060800.000000,MATCH
+Q6 night CM total (INR),"M2 (-631,513)",-631513.000000,-631513.000000,MATCH
+Q6 night CM per order,M2 (-21.52),-21.520000,-21.520000,MATCH
+Q6 day CM per order,M2 (97.17),97.170000,97.170000,MATCH
+Q9 night refund GMV rate %,M1/M2 (2.72%),2.720000,2.720000,MATCH
+Q9 day refund GMV rate %,M1 (1.81%),1.810000,1.810000,MATCH
+Q9 night rate if refund timestamp used %,M1 (3.63%),3.630000,3.630000,MATCH
+Q9 day rate if refund timestamp used %,M1 (1.66%),1.660000,1.660000,MATCH
+Q10 duplicate excess rows,"M1 (3,702)",3702.000000,3702.000000,MATCH
+Q10 unique order IDs,"M1 (336,547)",336547.000000,336547.000000,MATCH
+Q11 UTC rows,"M1 (102,224)",102224.000000,102224.000000,MATCH
+Q11 app rows,"M1 (238,025)",238025.000000,238025.000000,MATCH
+Q11 night orders if UTC read as IST,"M1 (23,876)",23876.000000,23876.000000,MATCH
+Q11 true night labelled day,"M1 (8,769)",8769.000000,8769.000000,MATCH
+Q11 day labelled night,"M1 (3,302)",3302.000000,3302.000000,MATCH
+"Q12 night orders/customer, free",M2 (0.7467),0.746700,0.746700,MATCH
+"Q12 night orders/customer, control",M2 (0.6501),0.650100,0.650100,MATCH
+Q12 lift %,M2 (14.9%),14.900000,14.900000,MATCH
+"Q12 night CBF per customer, free",M2 (27.82),27.820000,27.820000,MATCH
+"Q12 night CBF per customer, control",M2 (40.30),40.300000,40.300000,MATCH
+Q7 Bengaluru night CM/order,M2 (-1.77),-1.770000,-1.770000,MATCH
+Q7 Mumbai night CM/order,M2 (-9.41),-9.410000,-9.410000,MATCH
+Q7 Gurugram night CM/order,M2 (-50.65),-50.650000,-50.650000,MATCH
+Q7 Hyderabad night CM/order,M2 (-52.14),-52.140000,-52.140000,MATCH

@@ -1,0 +1,18 @@
+metric,family,treatment,control,abs_effect,ci_low,ci_high,relative_lift_pct,rel_ci_low,rel_ci_high,test,statistic,p_value,unit,note,p_holm_primary,significant_0.05
+Night conversion rate,primary,21.528107,21.175007,0.353100,-0.430719,1.136919,1.667531,-1.997355,5.469467,two-proportion z,0.882920,0.377279,percentage points,,0.377279,False
+Night orders per assigned customer,primary,0.746706,0.650129,0.096577,0.066960,0.126193,14.854998,10.299494,19.410502,Welch t (customer level),6.391414,0.000000,orders,bootstrap 95% CI 0.0673 to 0.1254,0.000000,True
+Night variable contribution per assigned customer,primary,27.821053,40.298440,-12.477387,-14.155448,-10.799325,-30.962456,-35.126541,-26.798370,Welch t (customer level),-14.573952,0.000000,Rs,bootstrap 95% CI -14.171 to -10.740,0.000000,True
+Night GMV per assigned customer,secondary,355.085468,308.514068,46.571400,32.102528,61.159635,15.095390,10.405531,19.823937,customer-level bootstrap (Welch p),6.277556,0.000000,Rs,Welch 95% CI 32.03 to 61.11,,True
+Night AOV (conditional on ordering),secondary,475.535941,474.542722,0.993219,-4.334332,6.245746,0.209300,-0.913370,1.316161,customer-clustered bootstrap,,0.688000,Rs,conditional on purchase; not a causal effect on all customers,,False
+Night variable contribution per delivered order,secondary,37.258384,61.985281,-24.726898,-25.882508,-23.568821,-39.891563,-41.755893,-38.023254,customer-clustered bootstrap,,0.000000,Rs,conditional on purchase,,True
+Night variable contribution margin (% of net revenue),secondary,36.435530,48.812965,-12.377436,-12.981656,-11.772115,,,,customer-clustered bootstrap,,0.000000,percentage points,ratio of sums,,True
+Customers with 2+ night orders (share of assigned),secondary,18.968623,17.629892,1.338731,0.599292,2.078169,7.593528,3.327783,12.035377,two-proportion z,3.547518,0.000389,percentage points,,,True
+Customers with 3+ night orders (share of assigned),secondary,14.513224,12.290690,2.222534,1.571353,2.873716,18.083070,12.455899,23.991819,two-proportion z,6.683889,0.000000,percentage points,,,True
+Night delivery-fee revenue per assigned customer,mechanism,0.000000,16.253229,-16.253229,-16.747354,-15.759104,,,,Welch t,-64.472740,0.000000,Rs,mechanical: fee waived by design,,True
+"Night contribution before delivery fee, per assigned customer",mechanism,27.821053,24.045211,3.775843,2.415951,5.135734,15.703097,,,Welch t,5.442148,0.000000,Rs,incremental orders earn a positive margin before fee,,True
+Night contribution per customer after refund scenario (22% margin lost on refunds),sensitivity,25.708060,38.442173,-12.734112,-14.346892,-11.121333,,,,Welch t,-15.475878,0.000000,Rs,scenario: refunds deduct 22% of refunded GMV (M2 assumption),,True
+Day orders per assigned customer (spillover check),secondary,3.453929,3.421299,0.032630,-0.025978,0.091237,0.953728,,,Welch t,1.091248,0.275170,orders,,,False
+Day variable contribution per assigned customer (spillover check),secondary,336.549572,331.537216,5.012357,-1.068733,11.093446,,,,Welch t,1.615553,0.106199,Rs,,,False
+Night refunded-order rate (refunded / delivered night orders),secondary,4.684525,4.555155,0.129370,-0.345836,0.609972,,,,customer-clustered bootstrap,,0.601500,percentage points,conditional on purchase,,False
+All orders per assigned customer (night + day),secondary,4.200635,4.071429,0.129207,0.063528,0.194885,3.173494,,,Welch t,3.855885,0.000115,orders,,,True
+Total variable contribution per assigned customer (night + day),secondary,364.370626,371.835655,-7.465030,-13.772105,-1.157954,-2.007615,,,Welch t,-2.319873,0.020353,Rs,,,True

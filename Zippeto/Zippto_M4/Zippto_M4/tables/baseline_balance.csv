@@ -1,0 +1,11 @@
+variable,treat_mean,treat_sd,treat_median,control_mean,control_sd,control_median,smd,test,p_value
+Tenure at assignment (days),253.617168,115.246655,254.000000,256.568797,115.800645,257.000000,-0.025550,Welch t,0.008847
+Pre-launch delivered orders per customer,3.407574,3.024526,3.000000,3.414123,3.068796,3.000000,-0.002149,Welch t,0.825681
+Pre-launch GMV per customer (Rs),1961.779445,1815.376300,1513.015000,1972.910632,1849.817516,1515.700000,-0.006074,Welch t,0.533723
+"Pre-launch AOV, customers with >=1 order (Rs)",575.663964,179.820030,555.500000,578.492463,179.069435,556.215000,-0.015762,Welch t,0.133528
+Share with >=1 pre-launch order,0.868187,0.338296,1.000000,0.857669,0.349398,1.000000,0.030584,two-proportion z,0.001726
+Pre-launch refunded-order rate (orders),0.030504,,,0.029918,,,0.003422,"two-proportion z (order level, descriptive)",0.517221
+City: Bengaluru (share),0.343871,0.475010,,0.340589,0.473919,,0.006918,chi-square (all cities) p=0.492,0.492489
+City: Gurugram (share),0.176747,0.381463,,0.181705,0.385611,,-0.012928,chi-square (all cities) p=0.492,0.492489
+City: Hyderabad (share),0.176652,0.381383,,0.178500,0.382942,,-0.004835,chi-square (all cities) p=0.492,0.492489
+City: Mumbai (share),0.302730,0.459450,,0.299206,0.457921,,0.007684,chi-square (all cities) p=0.492,0.492489

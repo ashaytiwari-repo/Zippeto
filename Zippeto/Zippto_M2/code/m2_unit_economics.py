@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Zippto Night Owl - M2 unit economics. Reads inputs/ (never modified), writes datasets/, charts/, results.json.
-Run: python code/m2_unit_economics.py   (every number in the report is produced here)"""
+
 from pathlib import Path
 import json, hashlib
 import numpy as np, pandas as pd

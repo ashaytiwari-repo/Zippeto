@@ -1,0 +1,19 @@
+fee,response,orders_per_customer,vc_per_customer,diff_vs_control,orders_needed_to_match_control,label
+25,"Linear: 8-week average response, proportional to the fee cut",0.650129,40.298440,0.000000,0.650129,Observed
+20,"Linear: 8-week average response, proportional to the fee cut",0.669445,38.331311,-1.967129,0.703800,Simulation
+15,"Linear: 8-week average response, proportional to the fee cut",0.688760,35.993476,-4.304964,0.771138,Simulation
+10,"Linear: 8-week average response, proportional to the fee cut",0.708075,33.462489,-6.835951,0.852726,Simulation
+5,"Linear: 8-week average response, proportional to the fee cut",0.727391,30.738348,-9.560092,0.953620,Simulation
+0,"Linear: 8-week average response, proportional to the fee cut",0.746706,27.821053,-12.477387,1.081594,Observed
+25,Front-loaded: most of the response comes from the first small fee cuts,0.650129,40.298440,0.000000,0.650129,Simulation
+20,Front-loaded: most of the response comes from the first small fee cuts,0.684897,39.216083,-1.082357,0.703800,Simulation
+15,Front-loaded: most of the response comes from the first small fee cuts,0.711938,37.204742,-3.093698,0.771138,Simulation
+10,Front-loaded: most of the response comes from the first small fee cuts,0.731254,34.557862,-5.740577,0.852726,Simulation
+5,Front-loaded: most of the response comes from the first small fee cuts,0.742843,31.391335,-8.907104,0.953620,Simulation
+0,Front-loaded: most of the response comes from the first small fee cuts,0.746706,27.821053,-12.477387,1.081594,Simulation
+25,"Steady-state: response measured in weeks 5-8, proportional to the fee cut",0.650129,40.298440,0.000000,0.650129,Simulation
+20,"Steady-state: response measured in weeks 5-8, proportional to the fee cut",0.659908,37.785247,-2.513193,0.703800,Simulation
+15,"Steady-state: response measured in weeks 5-8, proportional to the fee cut",0.669686,34.996717,-5.301723,0.771138,Simulation
+10,"Steady-state: response measured in weeks 5-8, proportional to the fee cut",0.679465,32.110402,-8.188038,0.852726,Simulation
+5,"Steady-state: response measured in weeks 5-8, proportional to the fee cut",0.689243,29.126302,-11.172137,0.953620,Simulation
+0,"Steady-state: response measured in weeks 5-8, proportional to the fee cut",0.699022,26.044418,-14.254022,1.081594,Simulation

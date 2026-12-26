@@ -1,0 +1,46 @@
+memo_figure,value,source,as_shown
+"night orders per customer, free delivery",0.746706,M4 statistical_results.csv,0.7467
+"night orders per customer, control",0.650129,M4 statistical_results.csv,0.6501
+order lift %,14.854998,M4,14.9%
+orders CI low,0.06696,M4,+0.067
+orders CI high,0.126193,M4,+0.126
+"conversion, free delivery %",21.528107,M4,21.53%
+"conversion, control %",21.175007,M4,21.18%
+conversion difference pp,0.3531,M4 (p=0.38),+0.35
+week 1 orders gap per customer,0.029029,M4 weekly_effects.csv,+0.029
+week 8 orders gap per customer,-2.4e-05,M4 weekly_effects.csv,about zero
+night contribution per order before fixed cost,48.709627,M3 q6_contribution.csv / M2,₹48.71
+fixed cost per night order,70.231401,M3 q6 / M2,₹70.23
+night contribution per order after fixed cost,-21.521775,M3 q6 / M2,-₹21.52
+day contribution per order,97.174278,M3 q6 / M2,₹97.17
+night contribution after fixed cost since launch,-631513.4296,M3 q6 / M2,"-₹631,513"
+contribution per customer difference (before fixed),-12.477387,M4,₹12.48
+contribution per customer relative,-30.962456,M4,-31.0%
+fees waived,393850.0,M4 results.json,"₹393,850"
+margin on extra orders,75916.7397521998,M4,"₹75,917"
+extra orders,2037.574681848628,M4,"2,038"
+lift needed to recover subsidy %,67.0989918856989,M4,67%
+"net shortfall, treated half, 8 weeks",263247.9042148694,M4,"₹263,248"
+break-even orders per store-night,47.218592,M2 break_even_analysis.csv,47
+actual orders per store-night,32.748884,M2,32.7
+store break-even min,45.365272,M2,45
+store break-even max,50.258372,M2,50
+store-nights covering cost %,15.736607,M2,15.7%
+Gurugram+Hyderabad share of night loss %,83.8107475458191,M3 q7 / M2,84%
+night on-time % (15-min promise),80.31217,M3 q5_on_time.csv,80.3%
+night within 10 min %,28.350884,M3 q5,28.4%
+day on-time % (10-min promise),66.584016,M3 q5,66.6%
+night delivery minutes,12.514399,M3 q5,12.5
+day delivery minutes,9.121946,M3 q5,9.1
+two-store coverage night CM (no orders lost),-116313.42959999992,M2 section 20 (recomputed),"-₹116,313"
+exit Gurugram+Hyderabad night CM,-102237.3034,M2 sensitivity_analysis.csv,"-₹102,237"
+night CM if all customers pay Rs25 (volume-adjusted),-368265.52538513066,M4 network simulation / M2,"-₹368,266"
+Bengaluru night contribution per order after fixed cost,-1.769188,M3 q7,-₹1.77
+Bengaluru orders per store-night,44.955357,M2,45.0
+Mumbai night contribution per order after fixed cost,-9.408401,M3 q7,-₹9.41
+Mumbai orders per store-night,40.058036,M2,40.1
+Gurugram night contribution per order after fixed cost,-50.654696,M3 q7,-₹50.65
+Gurugram orders per store-night,23.388393,M2,23.4
+Hyderabad night contribution per order after fixed cost,-52.143089,M3 q7,-₹52.14
+Hyderabad orders per store-night,22.59375,M2,22.6
+Bengaluru store-nights covering cost %,43.75,M2,43.8%

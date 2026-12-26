@@ -1,0 +1,5 @@
+outcome,treat_effect_week1,treat_effect_week1_lo,treat_effect_week1_hi,treat_effect_week1_p,week_slope_control,week_slope_p,interaction_per_week,interaction_lo,interaction_hi,interaction_p,joint_week_interaction_p,implied_effect_week8,control_mean
+"Weekly night conversion (0/1, linear probability)",0.016018,0.012180,0.019855,0.000000,0.000411,0.074667,-0.002419,-0.003071,-0.001766,0.000000,0.000000,-0.000914,0.068498
+Weekly night orders per customer,0.023883,0.018920,0.028847,0.000000,0.000466,0.120382,-0.003375,-0.004254,-0.002495,0.000000,0.000000,0.000261,0.081266
+Weekly night GMV per customer (Rs),11.660262,9.161363,14.159160,0.000000,0.290744,0.065731,-1.668239,-2.131736,-1.204742,0.000000,0.000000,-0.017412,38.564259
+Weekly night variable contribution per customer (Rs),-1.024101,-1.328799,-0.719404,0.000000,0.044995,0.059811,-0.153021,-0.215228,-0.090813,0.000001,0.000093,-2.095245,5.037305
