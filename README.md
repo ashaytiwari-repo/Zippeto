@@ -22,8 +22,9 @@
 | 🎁 **The bonus work** | **[Bonus folder](Zippeto/Zippto_Bonus/Zippto_Bonus/)** · [Bonus report](Zippeto/BONUS_REPORT.pdf) |
 | 🤖 **The app** | **[app.py](Zippeto/Zippto_Bonus/Zippto_Bonus/app.py)** · [How to run it](#-run-the-app) |
 ## Live dashboard
-[Open the dashboard](https://github.com/ashaytiwari-repo/Zippto-Dashboard)
-[Live dashboard link](https://zippto-dashboard-6hmhazjp6jfotan9mc7uqf.streamlit.app/)
+|---|---|
+| [Open the dashboard](https://github.com/ashaytiwari-repo/Zippto-Dashboard) |
+| [Live dashboard link](https://zippto-dashboard-6hmhazjp6jfotan9mc7uqf.streamlit.app/) |
 
 ## 🧩 The problem
 
