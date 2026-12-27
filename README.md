@@ -23,7 +23,7 @@
 | 🤖 **The app** | **[app.py](Zippeto/Zippto_Bonus/Zippto_Bonus/app.py)** · [How to run it](#-run-the-app) |
 ## Live dashboard
 [Open the dashboard](https://github.com/ashaytiwari-repo/Zippto-Dashboard)
-[Dashboard source code](https://zippto-dashboard-6hmhazjp6jfotan9mc7uqf.streamlit.app/)
+[Live dashboard link](https://zippto-dashboard-6hmhazjp6jfotan9mc7uqf.streamlit.app/)
 
 ## 🧩 The problem
 
