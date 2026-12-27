@@ -26,4 +26,4 @@ Restore ₹25 now (worth ₹263,248 per 8 weeks on the 21,098 customers tested; 
 ### 5. CFO Approval Required
 Approve (1) ending the free night fee waiver in all four cities with immediate effect; (2) the restricted pilot above, with a review after 8 weeks; (3) a freeze on new night stores until conditions (a) to (d) are met, including the two proposed targets.
 
-*Sources: M1–M4 reports and data; the M5 dashboard was not supplied and is not used. Figures cover the period since the 28 Sep 2026 launch.*
+
